@@ -2,7 +2,7 @@
 * {
   box-sizing: border-box;
 }
-
+/*
 :root {
   --blanc_crème: #fff7ed;
   --beige_clair:#f3dfca;
@@ -21,10 +21,7 @@
   --beige_pèche:#edc6a5;
   --orange_transparent:hsla(19, 100%, 55%, 0.2);
   --gris_foncé:hsl(0, 0%, 18%);
-}
-/* =====================================
-   STYLE GENERAL
-===================================== */
+}*/
 form span{
   margin-left: 240px;
 }
