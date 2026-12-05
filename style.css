@@ -559,9 +559,6 @@ strong {
   text-decoration: underline;
 }
 
-/* =====================================
-   FOOTER
-===================================== */
 
 footer {
   background-color: #392316;
@@ -596,9 +593,6 @@ footer a {
   text-decoration: none;
 }
 
-/* =====================================
-   RESPONSIVE TABLETTE
-===================================== */
 
 @media screen and (max-width: 900px) {
 
@@ -671,10 +665,6 @@ footer a {
     width: 45%;
   }
 }
-
-/* =====================================
-   RESPONSIVE MOBILE
-===================================== */
 
 @media screen and (max-width: 600px) {
 
